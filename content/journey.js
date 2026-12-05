@@ -162,9 +162,9 @@ window.JOURNEY = {
       threads: ["wonder"]
     },
 
-    // ---------- Teens ----------
+    // ---------- Secondary school (2009 starts S1) ----------
     {
-      id: "true-heart-mind", year: { en: "Teens", zh: "少年" }, sortKey: 2008, track: "faith",
+      id: "true-heart-mind", year: { en: "2009 · age 12 · S1", zh: "2009 · 12歲 · 中一" }, sortKey: 2009.1, track: "faith",
       title: { en: "True to the heart — and the mind", zh: "感性與理性上都覺得很真" },
       body: {
         en: "As a teenager I thought about faith a lot. I didn’t know Jesus well, yet Christianity felt true — emotionally, through the peace of prayer, and rationally too.\n\nIf it were false, how could anyone write a book so coherent, consistent with the world we’ve observed for thousands of years, and so life-changing, without a single flaw? That didn’t seem humanly possible. But I didn’t understand salvation, so I didn’t know how to actually become a believer.",
@@ -179,7 +179,7 @@ window.JOURNEY = {
 
     // ---------- 2009–2012 ----------
     {
-      id: "science-lectures", year: "2009", sortKey: 2009, track: "life",
+      id: "science-lectures", year: { en: "2009 · age 12 · S1", zh: "2009 · 12歲 · 中一" }, sortKey: 2009, track: "life",
       title: { en: "Falling in love with the universe", zh: "愛上宇宙" },
       body: {
         en: "I started going to popular-science lectures, stargazing events and camps — learning about our solar system, black holes and relativity.",
@@ -192,7 +192,7 @@ window.JOURNEY = {
       threads: ["seeking", "wonder"]
     },
     {
-      id: "yatc", year: "2010", sortKey: 2010, track: "life",
+      id: "yatc", year: { en: "2010 · age 13 · S2", zh: "2010 · 13歲 · 中二" }, sortKey: 2010, track: "life",
       title: { en: "Selected for YATC", zh: "入選 YATC" },
       body: {
         en: "When selections for the YATC were announced, I already had the knowledge needed. I hadn’t studied for this particular opportunity — I had simply followed my curiosity. I’m grateful to have been taught by top talents in the space industry.",
@@ -205,7 +205,7 @@ window.JOURNEY = {
       threads: ["doors"]
     },
     {
-      id: "olympiads", year: "2011", sortKey: 2011, track: "life",
+      id: "olympiads", year: { en: "2011 · age 14 · S3", zh: "2011 · 14歲 · 中三" }, sortKey: 2011, track: "life",
       title: { en: "Olympiads begin", zh: "開始參加奧林匹克比賽" },
       body: {
         en: "My love for the mysteries of the universe led me into science, physics and maths olympiads. For the first time, I felt a strong passion to dedicate so much time to something — not because anyone else wanted me to.",
@@ -214,7 +214,7 @@ window.JOURNEY = {
       threads: ["vocation"]
     },
     {
-      id: "ijso", year: "2012", sortKey: 2012, track: "life",
+      id: "ijso", year: { en: "2012 · age 15 · S4", zh: "2012 · 15歲 · 中四" }, sortKey: 2012, track: "life",
       title: { en: "IJSO — silver medal", zh: "國際初中科學奧林匹克——銀牌" },
       body: {
         en: "I represented Hong Kong at the International Junior Science Olympiad and won a silver medal. One night we went stargazing with contestants from other countries and shared our thoughts about science under the stars.",
@@ -229,16 +229,16 @@ window.JOURNEY = {
 
     // ---------- Secondary school (approximate) ----------
     {
-      id: "seeking-school", year: { en: "Secondary school", zh: "中學" }, sortKey: 2013, track: "faith",
+      id: "seeking-school", year: { en: "2012 · age 15 · S4", zh: "2012 · 15歲 · 中四" }, sortKey: 2012.1, track: "faith",
       title: { en: "Knocking, but the door stayed shut", zh: "多次尋求，門好像仍未打開" },
       body: {
-        en: "I tried Sunday school, transferred to a Christian secondary school and joined its fellowship. But as a newcomer I was often completely lost. I tried reading the Bible alone, from page one — after a page or two it felt too deep, and I stopped, confused.",
-        zh: "我嘗試上主日學，在高中轉讀基督教學校，並參加學校團契。但由於我是插班生，經常聽得一頭霧水。我亦嘗試獨自從頭看聖經，翻了一兩頁，覺得內容很深，就沒有看下去，並且覺得很困惑。"
+        en: "I tried Sunday school, transferred to a Christian secondary school in S4 and joined its fellowship. But as a newcomer I was often completely lost. I tried reading the Bible alone, from page one — after a page or two it felt too deep, and I stopped, confused.",
+        zh: "我嘗試上主日學，在中四轉讀基督教學校，並參加學校團契。但由於我是插班生，經常聽得一頭霧水。我亦嘗試獨自從頭看聖經，翻了一兩頁，覺得內容很深，就沒有看下去，並且覺得很困惑。"
       },
       threads: ["seeking"]
     },
     {
-      id: "cgmo", year: "2015", sortKey: 2015, track: "life",
+      id: "cgmo", year: { en: "2015 · age 18 · S6", zh: "2015 · 18歲 · 中六" }, sortKey: 2015, track: "life",
       title: { en: "CGMO — bronze medal", zh: "中國女子數學奧林匹克——銅牌" },
       body: {
         en: "I represented Hong Kong at the China Girls’ Mathematical Olympiad and won a bronze medal.",
@@ -247,7 +247,7 @@ window.JOURNEY = {
       threads: ["vocation"]
     },
     {
-      id: "hearing-not-understanding", year: "2015", sortKey: 2015.1, track: "faith",
+      id: "hearing-not-understanding", year: { en: "2015 · age 18 · S6", zh: "2015 · 18歲 · 中六" }, sortKey: 2015.1, track: "faith",
       title: { en: "Hearing, but not yet understanding", zh: "聽了很多遍，卻仍不明白" },
       body: {
         en: "I sought out Christian friends and teachers and heard the gospel many times. Yet I couldn’t grasp atonement — why sin has wages, or why Jesus paying for our sins means we aren’t punished.\n\nI knew human wisdom is limited, and that we don’t need to understand everything before believing. But salvation is the foundation: without it, I couldn’t know what Jesus had done for me. So I kept praying for God to open the door.",
