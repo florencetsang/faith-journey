@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Looking Up — Florence’s Life & Faith Journey</title>
+  <meta name="description" content="A stargazer’s journey from curiosity to faith." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#top" data-t="meta.title">Looking Up</a>
+    <div class="topbar-actions">
+      <button id="lang-btn" class="btn ghost" type="button"></button>
+      <button id="present-btn" class="btn primary" type="button"><span aria-hidden="true">▶</span> <span data-t="ui.present"></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="hero-eyebrow" aria-hidden="true">✦ ✧ ✦</p>
+      <h1 data-t="meta.title"></h1>
+      <p class="hero-sub" data-t="meta.subtitle"></p>
+      <p class="hero-intro" data-t="meta.intro"></p>
+      <blockquote class="key-verse">
+        <p data-t="meta.keyVerse.text"></p>
+        <cite data-t="meta.keyVerse.ref"></cite>
+      </blockquote>
+    </section>
+
+    <section class="controls" aria-label="Filters">
+      <div class="filter-group" role="group">
+        <button class="chip" data-filter="all" type="button" data-t="ui.all"></button>
+        <button class="chip life" data-filter="life" type="button" data-t="ui.life"></button>
+        <button class="chip faith" data-filter="faith" type="button" data-t="ui.faith"></button>
+      </div>
+      <div class="threads-bar">
+        <span class="threads-label" data-t="ui.threadsLabel"></span>
+        <div id="thread-chips" class="thread-chips"></div>
+      </div>
+      <p class="threads-hint" id="threads-hint"></p>
+    </section>
+
+    <section class="timeline-section" aria-labelledby="timeline-heading">
+      <h2 id="timeline-heading" class="section-title" data-t="ui.timeline"></h2>
+      <div class="track-heads" aria-hidden="true">
+        <span class="track-head life" data-t="ui.life"></span>
+        <span></span>
+        <span class="track-head faith" data-t="ui.faith"></span>
+      </div>
+      <div id="timeline" class="timeline">
+        <svg id="constellation" class="constellation" aria-hidden="true"></svg>
+      </div>
+    </section>
+
+    <section class="reflections-section" aria-labelledby="reflections-heading">
+      <h2 id="reflections-heading" class="section-title" data-t="ui.reflections"></h2>
+      <div id="reflections" class="reflections"></div>
+    </section>
+
+    <section class="closing-section" aria-labelledby="closing-heading">
+      <h2 id="closing-heading" class="section-title" data-t="closing.title"></h2>
+      <ol id="closing" class="closing"></ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-t="meta.keyVerse.ref"></p>
+  </footer>
+
+  <!-- Presentation mode overlay -->
+  <div id="present" class="present" hidden role="dialog" aria-modal="true" aria-label="Presentation">
+    <div id="slide" class="slide" aria-live="polite"></div>
+    <div class="present-bar">
+      <button id="prev-btn" class="btn ghost" type="button">‹</button>
+      <div id="dots" class="dots"></div>
+      <button id="next-btn" class="btn ghost" type="button">›</button>
+      <span class="present-help" data-t="ui.presentHelp"></span>
+      <button id="present-lang-btn" class="btn ghost" type="button" data-t="ui.langToggle"></button>
+      <button id="exit-btn" class="btn ghost" type="button" data-t="ui.exit"></button>
+    </div>
+  </div>
+
+  <script src="content/journey.js"></script>
+  <script src="js/stars.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/present.js"></script>
+</body>
+</html>
